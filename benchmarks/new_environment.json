@@ -1,0 +1,7 @@
+{
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "crypto": "3.23.0",
+  "source_sha256": "1fa8dc97ad39c693426800fa1e5ea21236a966885e08830d5ab212cfc0bd8941",
+  "seed": 42
+}
