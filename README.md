@@ -1,4 +1,4 @@
-# ChunkGuard — supplied SEFS source snapshot
+# ChunkGuard 
 
 This repository preserves the supplied 1,332-line app.py unchanged. Its identity as the exact version used in the manuscript has not been established. The report describes a 1,565-line version with recovery features absent here. Historical raw runs and the original 30-case suite have not been recovered.
 
