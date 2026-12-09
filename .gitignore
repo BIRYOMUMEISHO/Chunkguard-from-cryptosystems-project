@@ -1,0 +1,6 @@
+database/
+storage/
+*.sefskey
+__pycache__/
+.venv/
+.env
